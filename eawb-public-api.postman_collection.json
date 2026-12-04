@@ -2395,7 +2395,7 @@
 								"orders"
 							]
 						},
-						"description": "Creates a new order based on validated request data. Pallets, cargo and international: see the folder below.  \n  \n[View detailed documentation](https://www.eawb.ro/docs/api/orders/create-order)"
+						"description": "Creates a new order based on validated request data. Pallets, cargo and international: see the folder below. Bank holder (`extra.bank_holder`): maximum 35 characters.  \n  \n[View detailed documentation](https://www.eawb.ro/docs/api/orders/create-order)"
 					},
 					"response": [
 						{
@@ -2542,7 +2542,7 @@
 								"prices"
 							]
 						},
-						"description": "Calculates pricing for a shipment request and validates input data. Pallets, cargo and international: see the folder below.  \n  \n[View detailed documentation](https://www.eawb.ro/docs/api/orders/price-calculation)"
+						"description": "Calculates pricing for a shipment request and validates input data. Pallets, cargo and international: see the folder below. Bank holder (`extra.bank_holder`): maximum 35 characters.  \n  \n[View detailed documentation](https://www.eawb.ro/docs/api/orders/price-calculation)"
 					},
 					"response": [
 						{
